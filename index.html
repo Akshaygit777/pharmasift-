@@ -5,9 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Pharmasift</title>
-   
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                green: '#2ae836',
+                primary:'#FF5756',
+                white:"#FFFFFF"
+              },
+              fontSize:{
+                xs:"0.74rem",
+                lg:"2rem"
+              }
+            }
+          }
+        }
+      </script>
 </head>
 <body>
-    <h1>HELLO</h1>
+    <main>
+        <header>
+            <div class="flex justify-between px-4 py-7">
+                <img src="https://media.licdn.com/dms/image/v2/D560BAQGtp20UoYYQ4A/company-logo_200_200/company-logo_200_200/0/1698842867764/one_mg_logo?e=2147483647&v=beta&t=7z4J-GW2NAJxr3FScmn8yCFBejzMBvA3PpBFl8Ne5gY" 
+                alt="logo"
+                class="h-20">
+                <div class="flex gap-3">
+                    <a class="text-sm font-medium hover:text-primary hover:text-xl" href="">Our programs</a>
+                    <a class="text-sm font-medium hover:text-primary hover:text-xl"href="">Register Now</a>
+                    <a class="text-sm font-medium hover:text-primary hover:text-xl" href="">Contact Us</a>
+                </div>
+            </div>
+        </header>
+        <section class="py-20">
+            <div class="flex flex-col items-center gap-4">
+               <div class="flex flex-col items-center gap-2">
+                <h1 class="text-lg font-bold" >Lorem ipsum dolor sit amet.</h1>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto, quibusdam!
+                </p>
+                <div class="gap-3 flex">
+                    <button class="text-white bg-primary outline-none  rounded px-4 py-2 text-sm hover:bg-white hover:text-primary hover:border-2 hover:border-primary hover:drop-shadow-lg transition-all">Register</button>
+                    <button class="text-primary border-primary border-2  rounded px-4 py-2 text-sm hover:bg-primary ">Explore</button>
+                </div>
+               </div>
+            </div>
+        </section>
+    </main>
 </body>
+
 </html>
